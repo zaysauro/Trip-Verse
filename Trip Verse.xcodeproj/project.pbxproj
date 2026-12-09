@@ -1,0 +1,692 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		052D21A72E303DFB00CAA804 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21A62E303DF800CAA804 /* Models.swift */; };
+		052D21A92E303E3300CAA804 /* TripData.swift.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21A82E303E3000CAA804 /* TripData.swift.swift */; };
+		052D21AE2E303EEC00CAA804 /* TabViewRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21AD2E303ECA00CAA804 /* TabViewRoot.swift */; };
+		052D21B02E303F1400CAA804 /* TripPlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21AF2E303F1300CAA804 /* TripPlansView.swift */; };
+		052D21B42E303F5700CAA804 /* TripDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21B32E303F5200CAA804 /* TripDetailView.swift */; };
+		052D21B62E303FAA00CAA804 /* AddDayPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21B52E303FA800CAA804 /* AddDayPlanView.swift */; };
+		052D21B82E303FE800CAA804 /* AddTripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21B72E303FE300CAA804 /* AddTripView.swift */; };
+		052D21BA2E30406E00CAA804 /* EventsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21B92E30406C00CAA804 /* EventsView.swift */; };
+		052D21BC2E3040EA00CAA804 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21BB2E3040E600CAA804 /* MapView.swift */; };
+		052D21BE2E30411700CAA804 /* PassportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21BD2E30411300CAA804 /* PassportView.swift */; };
+		052D21C02E304E1A00CAA804 /* PhotoFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21BF2E304E1800CAA804 /* PhotoFeedView.swift */; };
+		052D21C32E3058B000CAA804 /* AddPostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21C22E3058AC00CAA804 /* AddPostView.swift */; };
+		052D21C52E305BDE00CAA804 /* ExploreView.swift.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21C42E305BD800CAA804 /* ExploreView.swift.swift */; };
+		052D21C72E30647200CAA804 /* AddProgramItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21C62E30647000CAA804 /* AddProgramItemView.swift */; };
+		052D21C92E3064A500CAA804 /* DayPlanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21C82E30649F00CAA804 /* DayPlanDetailView.swift */; };
+		052D21CB2E30669B00CAA804 /* AddEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21CA2E30669500CAA804 /* AddEventView.swift */; };
+		052D21CD2E30826A00CAA804 /* BackgroundGradientModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21CC2E30826800CAA804 /* BackgroundGradientModifier.swift */; };
+		052D21CF2E3084D300CAA804 /* MapRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21CE2E3084CD00CAA804 /* MapRepresentable.swift */; };
+		052D21D12E309C9A00CAA804 /* CountryData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21D02E309C9800CAA804 /* CountryData.swift */; };
+		052D21D52E30A3B800CAA804 /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21D42E30A3B600CAA804 /* Trip.swift */; };
+		052D21D72E30AA0900CAA804 /* AddEditEventSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21D62E30AA0600CAA804 /* AddEditEventSheet.swift */; };
+		052D21D92E30AA2C00CAA804 /* MapSearchSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21D82E30AA2300CAA804 /* MapSearchSheet.swift */; };
+		052D21DB2E30AA8C00CAA804 /* RouteBetweenEventsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21DA2E30AA8A00CAA804 /* RouteBetweenEventsSheet.swift */; };
+		052D21DF2E30B79500CAA804 /* AddPlanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21DE2E30B78E00CAA804 /* AddPlanDetailView.swift */; };
+		052D21E22E30B7EE00CAA804 /* TripEventsMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21E12E30B7E000CAA804 /* TripEventsMapView.swift */; };
+		052D21E42E30BD9C00CAA804 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21E32E30BD9900CAA804 /* Post.swift */; };
+		052D21E62E30BE2500CAA804 /* EditTripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21E52E30BE2400CAA804 /* EditTripView.swift */; };
+		052D21E82E30BE5100CAA804 /* TripRouteMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21E72E30BE4600CAA804 /* TripRouteMapView.swift */; };
+		052D21EA2E30D30700CAA804 /* TripModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21E92E30D30500CAA804 /* TripModel.swift */; };
+		052D21EC2E317FE300CAA804 /* DayPlansListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21EB2E317FDF00CAA804 /* DayPlansListView.swift */; };
+		052D21EE2E31846200CAA804 /* ProgramItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052D21ED2E31846100CAA804 /* ProgramItem.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		052D218A2E303D4000CAA804 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 052D21742E303D3D00CAA804 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 052D217B2E303D3D00CAA804;
+			remoteInfo = "Trip Verse";
+		};
+		052D21942E303D4000CAA804 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 052D21742E303D3D00CAA804 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 052D217B2E303D3D00CAA804;
+			remoteInfo = "Trip Verse";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		052D217C2E303D3D00CAA804 /* Trip Verse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Trip Verse.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		052D21892E303D4000CAA804 /* Trip VerseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Trip VerseTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		052D21932E303D4000CAA804 /* Trip VerseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Trip VerseUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		052D21A62E303DF800CAA804 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		052D21A82E303E3000CAA804 /* TripData.swift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripData.swift.swift; sourceTree = "<group>"; };
+		052D21AD2E303ECA00CAA804 /* TabViewRoot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabViewRoot.swift; sourceTree = "<group>"; };
+		052D21AF2E303F1300CAA804 /* TripPlansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPlansView.swift; sourceTree = "<group>"; };
+		052D21B32E303F5200CAA804 /* TripDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripDetailView.swift; sourceTree = "<group>"; };
+		052D21B52E303FA800CAA804 /* AddDayPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDayPlanView.swift; sourceTree = "<group>"; };
+		052D21B72E303FE300CAA804 /* AddTripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTripView.swift; sourceTree = "<group>"; };
+		052D21B92E30406C00CAA804 /* EventsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsView.swift; sourceTree = "<group>"; };
+		052D21BB2E3040E600CAA804 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		052D21BD2E30411300CAA804 /* PassportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassportView.swift; sourceTree = "<group>"; };
+		052D21BF2E304E1800CAA804 /* PhotoFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoFeedView.swift; sourceTree = "<group>"; };
+		052D21C22E3058AC00CAA804 /* AddPostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPostView.swift; sourceTree = "<group>"; };
+		052D21C42E305BD800CAA804 /* ExploreView.swift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift.swift; sourceTree = "<group>"; };
+		052D21C62E30647000CAA804 /* AddProgramItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProgramItemView.swift; sourceTree = "<group>"; };
+		052D21C82E30649F00CAA804 /* DayPlanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPlanDetailView.swift; sourceTree = "<group>"; };
+		052D21CA2E30669500CAA804 /* AddEventView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEventView.swift; sourceTree = "<group>"; };
+		052D21CC2E30826800CAA804 /* BackgroundGradientModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundGradientModifier.swift; sourceTree = "<group>"; };
+		052D21CE2E3084CD00CAA804 /* MapRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapRepresentable.swift; sourceTree = "<group>"; };
+		052D21D02E309C9800CAA804 /* CountryData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryData.swift; sourceTree = "<group>"; };
+		052D21D42E30A3B600CAA804 /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trip.swift; sourceTree = "<group>"; };
+		052D21D62E30AA0600CAA804 /* AddEditEventSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEditEventSheet.swift; sourceTree = "<group>"; };
+		052D21D82E30AA2300CAA804 /* MapSearchSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapSearchSheet.swift; sourceTree = "<group>"; };
+		052D21DA2E30AA8A00CAA804 /* RouteBetweenEventsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteBetweenEventsSheet.swift; sourceTree = "<group>"; };
+		052D21DE2E30B78E00CAA804 /* AddPlanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPlanDetailView.swift; sourceTree = "<group>"; };
+		052D21E12E30B7E000CAA804 /* TripEventsMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripEventsMapView.swift; sourceTree = "<group>"; };
+		052D21E32E30BD9900CAA804 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		052D21E52E30BE2400CAA804 /* EditTripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTripView.swift; sourceTree = "<group>"; };
+		052D21E72E30BE4600CAA804 /* TripRouteMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripRouteMapView.swift; sourceTree = "<group>"; };
+		052D21E92E30D30500CAA804 /* TripModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripModel.swift; sourceTree = "<group>"; };
+		052D21EB2E317FDF00CAA804 /* DayPlansListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPlansListView.swift; sourceTree = "<group>"; };
+		052D21ED2E31846100CAA804 /* ProgramItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramItem.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		052D217E2E303D3D00CAA804 /* Trip Verse */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Trip Verse";
+			sourceTree = "<group>";
+		};
+		052D218C2E303D4000CAA804 /* Trip VerseTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Trip VerseTests";
+			sourceTree = "<group>";
+		};
+		052D21962E303D4000CAA804 /* Trip VerseUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Trip VerseUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		052D21792E303D3D00CAA804 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052D21862E303D4000CAA804 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052D21902E303D4000CAA804 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		052D21732E303D3D00CAA804 = {
+			isa = PBXGroup;
+			children = (
+				052D21ED2E31846100CAA804 /* ProgramItem.swift */,
+				052D21EB2E317FDF00CAA804 /* DayPlansListView.swift */,
+				052D21E92E30D30500CAA804 /* TripModel.swift */,
+				052D21E72E30BE4600CAA804 /* TripRouteMapView.swift */,
+				052D21E52E30BE2400CAA804 /* EditTripView.swift */,
+				052D21E32E30BD9900CAA804 /* Post.swift */,
+				052D21E12E30B7E000CAA804 /* TripEventsMapView.swift */,
+				052D21DE2E30B78E00CAA804 /* AddPlanDetailView.swift */,
+				052D21DA2E30AA8A00CAA804 /* RouteBetweenEventsSheet.swift */,
+				052D21D82E30AA2300CAA804 /* MapSearchSheet.swift */,
+				052D21D62E30AA0600CAA804 /* AddEditEventSheet.swift */,
+				052D21D42E30A3B600CAA804 /* Trip.swift */,
+				052D21D02E309C9800CAA804 /* CountryData.swift */,
+				052D21CE2E3084CD00CAA804 /* MapRepresentable.swift */,
+				052D21CC2E30826800CAA804 /* BackgroundGradientModifier.swift */,
+				052D21CA2E30669500CAA804 /* AddEventView.swift */,
+				052D21C82E30649F00CAA804 /* DayPlanDetailView.swift */,
+				052D21C62E30647000CAA804 /* AddProgramItemView.swift */,
+				052D21C42E305BD800CAA804 /* ExploreView.swift.swift */,
+				052D21C22E3058AC00CAA804 /* AddPostView.swift */,
+				052D21BF2E304E1800CAA804 /* PhotoFeedView.swift */,
+				052D21BD2E30411300CAA804 /* PassportView.swift */,
+				052D21BB2E3040E600CAA804 /* MapView.swift */,
+				052D21B92E30406C00CAA804 /* EventsView.swift */,
+				052D21B72E303FE300CAA804 /* AddTripView.swift */,
+				052D21B52E303FA800CAA804 /* AddDayPlanView.swift */,
+				052D21B32E303F5200CAA804 /* TripDetailView.swift */,
+				052D21AF2E303F1300CAA804 /* TripPlansView.swift */,
+				052D21AD2E303ECA00CAA804 /* TabViewRoot.swift */,
+				052D21A82E303E3000CAA804 /* TripData.swift.swift */,
+				052D21A62E303DF800CAA804 /* Models.swift */,
+				052D217E2E303D3D00CAA804 /* Trip Verse */,
+				052D218C2E303D4000CAA804 /* Trip VerseTests */,
+				052D21962E303D4000CAA804 /* Trip VerseUITests */,
+				052D217D2E303D3D00CAA804 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		052D217D2E303D3D00CAA804 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				052D217C2E303D3D00CAA804 /* Trip Verse.app */,
+				052D21892E303D4000CAA804 /* Trip VerseTests.xctest */,
+				052D21932E303D4000CAA804 /* Trip VerseUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		052D217B2E303D3D00CAA804 /* Trip Verse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 052D219D2E303D4000CAA804 /* Build configuration list for PBXNativeTarget "Trip Verse" */;
+			buildPhases = (
+				052D21782E303D3D00CAA804 /* Sources */,
+				052D21792E303D3D00CAA804 /* Frameworks */,
+				052D217A2E303D3D00CAA804 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				052D217E2E303D3D00CAA804 /* Trip Verse */,
+			);
+			name = "Trip Verse";
+			packageProductDependencies = (
+			);
+			productName = "Trip Verse";
+			productReference = 052D217C2E303D3D00CAA804 /* Trip Verse.app */;
+			productType = "com.apple.product-type.application";
+		};
+		052D21882E303D4000CAA804 /* Trip VerseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 052D21A02E303D4000CAA804 /* Build configuration list for PBXNativeTarget "Trip VerseTests" */;
+			buildPhases = (
+				052D21852E303D4000CAA804 /* Sources */,
+				052D21862E303D4000CAA804 /* Frameworks */,
+				052D21872E303D4000CAA804 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				052D218B2E303D4000CAA804 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				052D218C2E303D4000CAA804 /* Trip VerseTests */,
+			);
+			name = "Trip VerseTests";
+			packageProductDependencies = (
+			);
+			productName = "Trip VerseTests";
+			productReference = 052D21892E303D4000CAA804 /* Trip VerseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		052D21922E303D4000CAA804 /* Trip VerseUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 052D21A32E303D4000CAA804 /* Build configuration list for PBXNativeTarget "Trip VerseUITests" */;
+			buildPhases = (
+				052D218F2E303D4000CAA804 /* Sources */,
+				052D21902E303D4000CAA804 /* Frameworks */,
+				052D21912E303D4000CAA804 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				052D21952E303D4000CAA804 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				052D21962E303D4000CAA804 /* Trip VerseUITests */,
+			);
+			name = "Trip VerseUITests";
+			packageProductDependencies = (
+			);
+			productName = "Trip VerseUITests";
+			productReference = 052D21932E303D4000CAA804 /* Trip VerseUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		052D21742E303D3D00CAA804 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					052D217B2E303D3D00CAA804 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					052D21882E303D4000CAA804 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 052D217B2E303D3D00CAA804;
+					};
+					052D21922E303D4000CAA804 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 052D217B2E303D3D00CAA804;
+					};
+				};
+			};
+			buildConfigurationList = 052D21772E303D3D00CAA804 /* Build configuration list for PBXProject "Trip Verse" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 052D21732E303D3D00CAA804;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 052D217D2E303D3D00CAA804 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				052D217B2E303D3D00CAA804 /* Trip Verse */,
+				052D21882E303D4000CAA804 /* Trip VerseTests */,
+				052D21922E303D4000CAA804 /* Trip VerseUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		052D217A2E303D3D00CAA804 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052D21872E303D4000CAA804 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052D21912E303D4000CAA804 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		052D21782E303D3D00CAA804 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				052D21E82E30BE5100CAA804 /* TripRouteMapView.swift in Sources */,
+				052D21D52E30A3B800CAA804 /* Trip.swift in Sources */,
+				052D21CD2E30826A00CAA804 /* BackgroundGradientModifier.swift in Sources */,
+				052D21B42E303F5700CAA804 /* TripDetailView.swift in Sources */,
+				052D21EC2E317FE300CAA804 /* DayPlansListView.swift in Sources */,
+				052D21BA2E30406E00CAA804 /* EventsView.swift in Sources */,
+				052D21DB2E30AA8C00CAA804 /* RouteBetweenEventsSheet.swift in Sources */,
+				052D21A72E303DFB00CAA804 /* Models.swift in Sources */,
+				052D21DF2E30B79500CAA804 /* AddPlanDetailView.swift in Sources */,
+				052D21BC2E3040EA00CAA804 /* MapView.swift in Sources */,
+				052D21EA2E30D30700CAA804 /* TripModel.swift in Sources */,
+				052D21BE2E30411700CAA804 /* PassportView.swift in Sources */,
+				052D21B82E303FE800CAA804 /* AddTripView.swift in Sources */,
+				052D21C02E304E1A00CAA804 /* PhotoFeedView.swift in Sources */,
+				052D21AE2E303EEC00CAA804 /* TabViewRoot.swift in Sources */,
+				052D21B62E303FAA00CAA804 /* AddDayPlanView.swift in Sources */,
+				052D21CF2E3084D300CAA804 /* MapRepresentable.swift in Sources */,
+				052D21C92E3064A500CAA804 /* DayPlanDetailView.swift in Sources */,
+				052D21C32E3058B000CAA804 /* AddPostView.swift in Sources */,
+				052D21C52E305BDE00CAA804 /* ExploreView.swift.swift in Sources */,
+				052D21CB2E30669B00CAA804 /* AddEventView.swift in Sources */,
+				052D21E62E30BE2500CAA804 /* EditTripView.swift in Sources */,
+				052D21E42E30BD9C00CAA804 /* Post.swift in Sources */,
+				052D21D12E309C9A00CAA804 /* CountryData.swift in Sources */,
+				052D21E22E30B7EE00CAA804 /* TripEventsMapView.swift in Sources */,
+				052D21D72E30AA0900CAA804 /* AddEditEventSheet.swift in Sources */,
+				052D21EE2E31846200CAA804 /* ProgramItem.swift in Sources */,
+				052D21D92E30AA2C00CAA804 /* MapSearchSheet.swift in Sources */,
+				052D21B02E303F1400CAA804 /* TripPlansView.swift in Sources */,
+				052D21C72E30647200CAA804 /* AddProgramItemView.swift in Sources */,
+				052D21A92E303E3300CAA804 /* TripData.swift.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052D21852E303D4000CAA804 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052D218F2E303D4000CAA804 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		052D218B2E303D4000CAA804 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 052D217B2E303D3D00CAA804 /* Trip Verse */;
+			targetProxy = 052D218A2E303D4000CAA804 /* PBXContainerItemProxy */;
+		};
+		052D21952E303D4000CAA804 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 052D217B2E303D3D00CAA804 /* Trip Verse */;
+			targetProxy = 052D21942E303D4000CAA804 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		052D219B2E303D4000CAA804 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		052D219C2E303D4000CAA804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		052D219E2E303D4000CAA804 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSFileProviderDomainUsageDescription = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Trip-Verse";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		052D219F2E303D4000CAA804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSFileProviderDomainUsageDescription = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Trip-Verse";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		052D21A12E303D4000CAA804 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Trip-VerseTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Trip Verse.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Trip Verse";
+			};
+			name = Debug;
+		};
+		052D21A22E303D4000CAA804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Trip-VerseTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Trip Verse.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Trip Verse";
+			};
+			name = Release;
+		};
+		052D21A42E303D4000CAA804 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Trip-VerseUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Trip Verse";
+			};
+			name = Debug;
+		};
+		052D21A52E303D4000CAA804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Trip-VerseUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Trip Verse";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		052D21772E303D3D00CAA804 /* Build configuration list for PBXProject "Trip Verse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052D219B2E303D4000CAA804 /* Debug */,
+				052D219C2E303D4000CAA804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		052D219D2E303D4000CAA804 /* Build configuration list for PBXNativeTarget "Trip Verse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052D219E2E303D4000CAA804 /* Debug */,
+				052D219F2E303D4000CAA804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		052D21A02E303D4000CAA804 /* Build configuration list for PBXNativeTarget "Trip VerseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052D21A12E303D4000CAA804 /* Debug */,
+				052D21A22E303D4000CAA804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		052D21A32E303D4000CAA804 /* Build configuration list for PBXNativeTarget "Trip VerseUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052D21A42E303D4000CAA804 /* Debug */,
+				052D21A52E303D4000CAA804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 052D21742E303D3D00CAA804 /* Project object */;
+}
